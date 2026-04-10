@@ -1,0 +1,109 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+:root {
+  --color1: #001010;
+}
+
+body {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Oo8A0TIKI1Xom8cX5abARx3aGse0EESIfrW04TXXNA&s=10");
+}
+
+header {
+  background-color: green;
+  padding: 20px;
+  width: 100%;
+  position: fixed;
+}
+
+#nav-main {
+  display: flex;
+  padding-top: 84px;
+}
+
+#nav-main.box {
+    width: 50%;    /* Largura de cada bloco */
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+#nav-main nav {
+  background-color: black;
+  display: block;
+  width: 50%;
+  padding: 10px;
+  transition-duration: 1s;
+  text-align: center;
+}
+
+#nav-main main {
+  background-color: #00000070;
+}
+
+.blank-box {
+  background-color: white;
+  margin: 40px;
+  border-radius: 10px;
+}
+
+.blank-box h2 {
+  background-color: darkgreen;
+  color: white;
+  padding: 10px;
+  border-radius: 10px 10px 0px 0px;
+}
+
+.blank-box p {
+  text-align: justify;
+  padding: 20px;
+  line-height: 25px;
+}
+
+#hidroz {
+  width: 100%;
+}
+
+#white-small-hidroz {
+  height: 40px;
+  filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.5));
+}
+
+#generic {
+  background-color: black;
+  margin-top: -5px;
+  height: 80px;
+}
+
+#nav-main nav:hover {
+  width: 150%;
+  left: 0;
+  transform: translateX(0); /* Return to natural left alignment */
+}
+
+#nav-main a {
+  display: block;
+  text-decoration: none;
+  color: white;
+}
+
+#nav-main nav .smooth-text {
+  display: inline-block; /* Required for transform to work on text */
+  position: relative;
+  left: 50%; /* Move starting point to middle */
+  transform: translateX(-50%); /* Pull center of text to that middle point */
+  transition: transform 0.5s ease, left 0.5s ease;
+}
+
+
+#show {
+  display: block;
+}
+
+footer {
+  background-color: black;
+  color: gray;
+  padding: 20px;
+  text-align: center;
+}
